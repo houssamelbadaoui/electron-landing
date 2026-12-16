@@ -4,6 +4,8 @@ RUN apt-get update && apt-get install -y \
     unzip \
     git \
     libzip-dev \
+    libssl-dev \
+    pkg-config \
     && rm -rf /var/lib/apt/lists/*
 
 RUN docker-php-ext-install zip
