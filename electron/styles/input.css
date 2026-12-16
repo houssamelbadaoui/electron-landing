@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@source "../index.html";
+@source "../order.html";
+@source "../thanks.html";
+@source "../renderer.js";
