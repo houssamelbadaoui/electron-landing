@@ -8,12 +8,11 @@ if(!$url){
     throw new RuntimeException("MONGODB_URL is not configured.");
 }
 
+// Mongodb client
 $client = new MongoDB\Client($url);
 
-try {
-    $client->selectDatabase("admin")->command(["ping" => 1]);
+// select database
+$db = $client->selectDatabase("vyro");
 
-    echo "Successfully connected to MongoDB Atlas!";
-} catch (Throwable $e) {
-    echo "MongoDB connection failed: " . $e->getMessage();
-}
+// collection
+$orders = $db->selectCollection("orders");

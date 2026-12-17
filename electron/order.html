@@ -55,7 +55,7 @@
           </p>
         </div>
 
-        <form id="order-form" class="space-y-6">
+        <form id="orderForm" class="space-y-6">
           <div>
             <label
               for="firstName"
@@ -117,11 +117,10 @@
             Confirm order
           </button>
 
-          <p class="text-center text-xs text-gray-500">
-            Your information will only be used to process your order.
-          </p>
+          <p id="formMessage" class="text-center text-sm" role="alert"></p>
         </form>
       </section>
     </main>
+    <script src="./renderer.js"></script>
   </body>
 </html>
